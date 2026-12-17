@@ -28,7 +28,9 @@ def solve(chunk):
     db = 0
     ns = -stride
     while ff and bf:
-        if len(ff) < len(bf) or (len(ff) == len(bf) and df <= db):
+        lf = len(ff)
+        lb = len(bf)
+        if lf < lb or (lf == lb and df <= db):
             cur, nxt, mark, opp = ff, fn, 1, 2
             forward = True
         else:
